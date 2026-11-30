@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div>
+            <h1>Manage Your Task</h1>
+            <h3>Stay Organised And Productive</h3>
+        </div>
+    </header>
+    <hr>
+    <main>
+        <div>
+            <form>
+                <h2>Task Input Section</h2>
+                <input type="text" id="task" placeholder="Enter your task...">
+                <button onClick="add(event)">Add</button>
+            </form>
+            <hr>
+            <div>
+                <h2>Number of Tasks</h2>
+                <p id="num"></p>
+            </div>
+            <hr>
+            <div>
+                <h2>Task List</h2>
+                <ul id="list"></ul>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>

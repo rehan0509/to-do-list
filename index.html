@@ -4,38 +4,52 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>To Do List</title>
+
+    <title>My To Do List</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <header>
-        <div>
-            <h1>Manage Your Task</h1>
-            <h3>Stay Organised And Productive</h3>
-        </div>
-    </header>
-    <hr>
-    <main>
-        <div>
-            <form>
-                <h2>Task Input Section</h2>
-                <input type="text" id="task" placeholder="Enter your task...">
-                <button onClick="add(event)">Add</button>
-            </form>
-            <hr>
-            <div>
-                <h2>Number of Tasks</h2>
-                <p id="num"></p>
-            </div>
-            <hr>
-            <div>
-                <h2>Task List</h2>
-                <ul id="list"></ul>
-            </div>
-        </div>
-    </main>
-    <script src="script.js"></script>
-</body>
 
+    <header>
+        <h1>My To Do List</h1>
+        <p>Stay Organized And Productive</p>
+    </header>
+
+    <main>
+
+        <div class="container">
+
+            <h2>Add Your Tasks</h2>
+
+            <form onsubmit="add(event)">
+
+                <input type="text" id="task" placeholder="Enter your task...">
+
+                <button type="submit">Add Task</button>
+
+            </form>
+
+            <hr>
+
+            <h2>Total Tasks</h2>
+
+            <p id="num">0</p>
+
+            <hr>
+
+            <h2>My Tasks</h2>
+
+            <ul id="list"></ul>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
 </html>
+
+
